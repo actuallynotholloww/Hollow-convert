@@ -1,6 +1,6 @@
 package com.hollowshote.htmlviewer
 
-import android.app.Activity
+import androidx.activity.ComponentActivity
 import android.os.Bundle
 import android.content.Intent
 import android.net.Uri
@@ -14,7 +14,7 @@ import androidx.documentfile.provider.DocumentFile
 import androidx.webkit.WebViewAssetLoader
 import java.util.Locale
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private lateinit var web: WebView
     private lateinit var status: TextView
     private var projectRoot: DocumentFile? = null
